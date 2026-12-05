@@ -489,6 +489,14 @@ with Pairwise Ranking and Generative Fusion
     <td> <a href="https://github.com/davidanugraha/proxylm">
   <img src="https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white" alt="PDF Badge"></a></td>
   </tr>
+<tr>
+    <td>DRIFT: Detecting Representational Inconsistencies for Factual Truthfulness</td>
+    <td>Hallucination Detection</td>
+    <td><a href="https://arxiv.org/abs/2601.14210"> 
+      <img src="https://img.shields.io/badge/PDF-arXiv 2026-10868" alt="PDF Badge">
+      </a></td>
+    <td> </td>
+  </tr>
 </table>
 
 ### Domain Adaptation <a name="domain-adaptation"></a>
