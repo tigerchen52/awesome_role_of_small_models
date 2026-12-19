@@ -400,7 +400,7 @@ with Pairwise Ranking and Generative Fusion
 </td>
     <td>Model Routing</td>
     <td><a href="https://arxiv.org/abs/2610.02491"> 
-      <img src="https://img.shields.io/badge/PDF-arXiv 2026-10868" alt="PDF Badge">
+      <img src="https://img.shields.io/badge/PDF-ICLR 2027-10868" alt="PDF Badge">
       </a></td>
     <td> </td>
 </tr>
