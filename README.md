@@ -402,7 +402,8 @@ with Pairwise Ranking and Generative Fusion
     <td><a href="https://arxiv.org/abs/2610.02491"> 
       <img src="https://img.shields.io/badge/PDF-ICLR 2027-10868" alt="PDF Badge">
       </a></td>
-    <td> </td>
+    <td><a href="https://github.com/ZhixuDu/MoA4TokenVal">
+  <img src="https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white" alt="PDF Badge"></a> </td>
 </tr>
 </table>
 
