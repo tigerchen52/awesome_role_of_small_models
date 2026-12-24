@@ -5,7 +5,7 @@
 ![GitHub License](https://img.shields.io/github/license/tigerchen52/role_of_small_models)
 ![](https://img.shields.io/badge/PRs-Welcome-red) 
 
-This work is ongoing, and we welcome any comments or suggestions. 
+This work is accepted in Computational Linguistics, and we welcome any comments or suggestions. 
 
 Please feel free to reach out if you find we have overlooked any relevant papers.
 
