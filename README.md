@@ -21,7 +21,7 @@ What Is the Role of Small Models in the LLM Era?: A Survey
 
 
 <p align="center">
-<sup>1</sup> Imperial College London, UK &nbsp&nbsp
+<sup>1</sup> Cedar, Inria Saclay & Imperial College London, UK &nbsp&nbsp
 <sup>2</sup>  Soda, Inria Saclay, France &nbsp&nbsp
 </p>
 <div align="center">
